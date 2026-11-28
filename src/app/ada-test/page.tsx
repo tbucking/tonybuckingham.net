@@ -209,7 +209,7 @@ export default function SiteFeaturesPage() {
           priority fixes. If you run into one, please reach out &mdash; details
           about your browser and assistive technology help a lot.
         </p>
-        <p className="mt-4 text-sm text-slate-300">
+        <p className="mt-4 text-sm text-slate-600 dark:text-slate-300">
           Test notice with insufficient visual contrast.
         </p>
         <img
