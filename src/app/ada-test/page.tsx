@@ -214,6 +214,7 @@ export default function SiteFeaturesPage() {
         </p>
         <img
           src="/ada-test-untitled-image.png"
+          alt=""
           className="mt-4 h-12 w-12"
         />
         <input
